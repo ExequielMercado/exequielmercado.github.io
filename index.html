@@ -1,332 +1,463 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Exequiel David Mercado | Data & BI Analyst · AI Automation</title>
-  <meta name="description" content="Portafolio técnico de Exequiel David Mercado. Analista de Datos & Operaciones (GTR / BI) y Automatización con IA (n8n, SQL, Power BI, Next.js)." />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            bg: '#090d16',
-            card: '#111827',
-            border: '#1f2937',
-          }
-        }
-      }
-    }
-  </script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Exequiel David Mercado | Data & BI Analyst · AI Automation</title>
+<meta name="description" content="Portafolio técnico de Exequiel David Mercado. Analista de Datos & Operaciones (GTR / BI) y Automatización con IA (n8n, SQL, Power BI, Next.js). Córdoba, Argentina." />
+<meta name="author" content="Exequiel David Mercado" />
+<meta name="theme-color" content="#090d16" />
+<link rel="canonical" href="https://exequielmercado.github.io/" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Exequiel David Mercado" />
+<meta property="og:locale" content="es_AR" />
+<meta property="og:title" content="Exequiel David Mercado | Data & BI Analyst · AI Automation" />
+<meta property="og:description" content="Analista de Datos & Operaciones (GTR / BI) y Automatización con IA. SQL, Power BI, n8n, Next.js. Proyectos en producción con impacto medible." />
+<meta property="og:url" content="https://exequielmercado.github.io/" />
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Exequiel David Mercado | Data & BI Analyst · AI Automation" />
+<meta name="twitter:description" content="Analista de Datos & Operaciones (GTR / BI) y Automatización con IA. SQL, Power BI, n8n, Next.js." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090d16'/%3E%3Ctext x='32' y='44' font-size='30' font-family='monospace' font-weight='700' fill='%2338bdf8' text-anchor='middle'%3EEM%3C/text%3E%3C/svg%3E" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Exequiel David Mercado","url":"https://exequielmercado.github.io/","jobTitle":"Data & BI Analyst · AI Automation","address":{"@type":"PostalAddress","addressLocality":"Córdoba","addressCountry":"AR"},"sameAs":["https://github.com/ExequielMercado","https://www.linkedin.com/in/exequiel-mercado-9b38561ab/"]}
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','system-ui','sans-serif'], mono: ['JetBrains Mono','ui-monospace','monospace'] } } } }
+</script>
+<style>
+  body{background:#090d16;background-image:radial-gradient(60rem 30rem at 85% -10%,rgba(56,189,248,.08),transparent 60%),radial-gradient(40rem 25rem at -10% 20%,rgba(52,211,153,.05),transparent 60%);background-repeat:no-repeat}
+  .chip{padding:.125rem .5rem;border-radius:.375rem;background:#1e293b;color:#cbd5e1;font:500 11px 'JetBrains Mono',monospace}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.625rem 1.1rem;border-radius:.75rem;font-size:.875rem;font-weight:600;transition:all .2s;cursor:pointer}
+  .btn:active{transform:scale(.97)}
+  .btn-p{background:#38bdf8;color:#020617}.btn-p:hover{background:#7dd3fc;box-shadow:0 0 24px -4px rgba(56,189,248,.55)}
+  .btn-s{background:#1e293b;color:#fff;border:1px solid #334155}.btn-s:hover{background:#273449;border-color:#475569}
+  .card{background:#0f1626;border:1px solid #1e293b;border-radius:1rem;transition:border-color .25s,transform .25s}
+  .card:hover{border-color:rgba(56,189,248,.4)}
+  .lbl{font:600 11px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em}
+  .nav-link{position:relative;transition:color .2s}
+  .nav-link::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:#38bdf8;transform:scaleX(0);transition:transform .25s;border-radius:2px}
+  .nav-link.active{color:#fff}.nav-link.active::after{transform:scaleX(1)}
+  .acc-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+  .acc-panel>div{overflow:hidden}
+  .acc-open .acc-panel{grid-template-rows:1fr}
+  .acc-open .acc-ico{transform:rotate(180deg)}
+  .acc-ico{transition:transform .25s}
+  .flow{font:12px/1.7 'JetBrains Mono',monospace;color:#cbd5e1;white-space:pre-wrap;word-break:break-word}
+  :focus-visible{outline:2px solid #38bdf8;outline-offset:2px;border-radius:.5rem}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto!important}}
+</style>
 </head>
-<body class="bg-[#090d16] text-slate-200 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200">
+<body class="text-slate-300 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-100">
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-[#090d16]/85 border-b border-slate-800/80">
-    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="#" class="font-mono text-sm font-semibold tracking-tight text-white flex items-center gap-2">
-        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-        exequiel<span class="text-sky-400">.mercado</span>
-      </a>
-      <nav class="hidden sm:flex items-center gap-6 text-sm text-slate-400">
-        <a href="#proyectos" class="hover:text-white transition">Proyectos</a>
-        <a href="#stack" class="hover:text-white transition">Stack Técnico</a>
-        <a href="#experiencia" class="hover:text-white transition">Experiencia</a>
-        <a href="#contacto" class="px-3.5 py-1.5 rounded-lg bg-sky-500/10 text-sky-400 border border-sky-500/30 hover:bg-sky-500/20 transition font-medium">Contacto</a>
-      </nav>
+<!-- Barra de progreso de lectura -->
+<div class="fixed top-0 left-0 right-0 h-[3px] z-[60] pointer-events-none"><div id="progress" class="h-full w-0 bg-gradient-to-r from-sky-400 to-emerald-400"></div></div>
+
+<header class="sticky top-0 z-50 backdrop-blur-md bg-[#090d16]/85 border-b border-slate-800/80">
+  <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#top" class="font-mono text-sm font-semibold tracking-tight text-white flex items-center gap-2">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>exequiel<span class="text-sky-400">.mercado</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-6 text-sm text-slate-400" aria-label="Principal">
+      <a data-nav href="#proyectos" class="nav-link hover:text-white">Proyectos</a>
+      <a data-nav href="#stack" class="nav-link hover:text-white">Stack</a>
+      <a data-nav href="#experiencia" class="nav-link hover:text-white">Experiencia</a>
+      <a data-nav href="#formacion" class="nav-link hover:text-white">Formación</a>
+      <a href="#contacto" class="px-3.5 py-1.5 rounded-lg bg-sky-500/10 text-sky-400 border border-sky-500/30 hover:bg-sky-500/20 transition font-medium">Contacto</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 -mr-2 text-slate-300 hover:text-white" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+      <svg id="icoOpen" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg id="icoClose" class="hidden" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden border-t border-slate-800/80 bg-[#090d16]/95 px-5 py-3 flex-col text-sm" aria-label="Móvil">
+    <a data-nav href="#proyectos" class="nav-link block py-3 text-slate-300">Proyectos</a>
+    <a data-nav href="#stack" class="nav-link block py-3 text-slate-300">Stack Técnico</a>
+    <a data-nav href="#experiencia" class="nav-link block py-3 text-slate-300">Experiencia</a>
+    <a data-nav href="#formacion" class="nav-link block py-3 text-slate-300">Formación</a>
+    <a href="#contacto" class="block py-3 text-sky-400 font-medium">Contacto</a>
+  </nav>
+</header>
+
+<main id="top" class="max-w-5xl mx-auto px-5">
+
+  <!-- Hero -->
+  <section class="pt-14 pb-14 md:pt-24 md:pb-20 border-b border-slate-800/80">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/60 border border-slate-700/70 text-slate-300 text-xs font-mono mb-6">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      Córdoba, Argentina · Modalidad Flexible / Global
     </div>
-  </header>
+    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.05]">Exequiel David <span class="bg-gradient-to-r from-sky-400 to-emerald-400 bg-clip-text text-transparent">Mercado</span></h1>
+    <p class="mt-4 text-lg sm:text-xl font-medium text-sky-400">Analista de Datos &amp; Operaciones (GTR / BI) · Automatización con IA</p>
+    <p class="mt-1 font-mono text-xs text-slate-500">n8n · SQL · Power BI</p>
+    <p class="mt-5 max-w-2xl text-slate-300/90 leading-relaxed">
+      Técnico Electrónico y estudiante de Ingeniería Electrónica (UNC) con más de 4 años en entornos tecnológicos y operativos críticos. Combino análisis de KPIs en tiempo real, SQL y visualización de datos con el desarrollo de flujos automatizados con IA orientados a reducir costos y carga operativa.
+    </p>
 
-  <main class="max-w-5xl mx-auto px-5">
+    <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl">
+      <div class="card p-4"><div class="text-2xl font-bold text-white font-mono">+4 años</div><div class="text-xs text-slate-400 mt-1">Operaciones &amp; Cloud Tech</div></div>
+      <div class="card p-4"><div class="text-2xl font-bold text-emerald-400 font-mono">-94%</div><div class="text-xs text-slate-400 mt-1">Consumo tokens (FinOps)</div></div>
+      <div class="card p-4"><div class="text-2xl font-bold text-sky-400 font-mono">100k</div><div class="text-xs text-slate-400 mt-1">Iteraciones Monte Carlo</div></div>
+      <div class="card p-4"><div class="text-2xl font-bold text-indigo-400 font-mono">3 Apps</div><div class="text-xs text-slate-400 mt-1">Sistemas en producción</div></div>
+    </div>
 
-    <!-- Hero -->
-    <section class="pt-16 pb-14 md:pt-24 md:pb-20 border-b border-slate-800/80">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-mono mb-6">
-        <span>●</span> Disponible para roles 100% Remotos (Data · BI · Ops · AI Automation)
-      </div>
+    <div class="mt-8 flex flex-wrap items-center gap-3">
+      <a href="#proyectos" class="btn btn-p">Ver Proyectos Técnicos</a>
+      <button type="button" data-copy="exequiel797@gmail.com" class="btn btn-s" aria-live="polite">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h10"/></svg>
+        <span data-copy-label>Copiar email</span>
+      </button>
+      <a href="https://www.linkedin.com/in/exequiel-mercado-9b38561ab/" target="_blank" rel="noopener" class="btn btn-s">LinkedIn ↗</a>
+      <a href="https://github.com/ExequielMercado" target="_blank" rel="noopener" class="btn btn-s">GitHub ↗</a>
+    </div>
+  </section>
 
-      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-        Exequiel David Mercado
-      </h1>
-      <p class="mt-3 text-lg sm:text-xl font-medium text-sky-400">
-        Analista de Datos &amp; Operaciones (GTR / BI) · Automatización con IA (n8n · SQL · Power BI)
-      </p>
-      <p class="mt-5 max-w-2xl text-slate-400 leading-relaxed text-base">
-        Técnico Electrónico y estudiante de Ingeniería Electrónica (UNC) con más de 4 años en entornos tecnológicos y operativos críticos. Combino análisis de KPIs en tiempo real, SQL y visualización de datos con el desarrollo de flujos automatizados con IA orientados a reducir costos y carga operativa.
-      </p>
+  <!-- Proyectos -->
+  <section id="proyectos" class="py-16 border-b border-slate-800/80 scroll-mt-16">
+    <span class="lbl text-sky-400">Portafolio Técnico</span>
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Proyectos en Producción</h2>
+    <p class="mt-2 mb-10 text-sm text-slate-400 max-w-2xl">Arquitecturas reales enfocadas en datos, automatización y eficiencia operativa. Cada proyecto sigue el formato Problema → Solución → Impacto.</p>
 
-      <!-- KPIs rápidos -->
-      <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl">
-        <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-          <div class="text-xl font-bold text-white font-mono">+4 años</div>
-          <div class="text-xs text-slate-400 mt-0.5">Operaciones &amp; Cloud Tech</div>
+    <div class="space-y-6">
+
+      <!-- P1 -->
+      <article class="card p-6 sm:p-7">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-mono text-xs">AI &amp; FinOps</span>
+          <span class="font-mono text-xs text-slate-500">Producción</span>
         </div>
-        <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-          <div class="text-xl font-bold text-emerald-400 font-mono">-94%</div>
-          <div class="text-xs text-slate-400 mt-0.5">Consumo tokens (FinOps)</div>
-        </div>
-        <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-          <div class="text-xl font-bold text-sky-400 font-mono">100k</div>
-          <div class="text-xs text-slate-400 mt-0.5">Iteraciones Monte Carlo</div>
-        </div>
-        <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-          <div class="text-xl font-bold text-indigo-400 font-mono">3 Apps</div>
-          <div class="text-xs text-slate-400 mt-0.5">Sistemas en producción</div>
-        </div>
-      </div>
-
-      <!-- Botones -->
-      <div class="mt-8 flex flex-wrap items-center gap-3">
-        <a href="#proyectos" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition">
-          Ver Proyectos Técnicos
-        </a>
-        <a href="https://github.com/ExequielMercado" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-800 text-white border border-slate-700 text-sm font-medium transition">
-          GitHub (@ExequielMercado)
-        </a>
-        <a href="https://www.linkedin.com/in/exequiel-mercado-9b38561ab/" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-800 text-white border border-slate-700 text-sm font-medium transition">
-          LinkedIn
-        </a>
-      </div>
-    </section>
-
-    <!-- Proyectos -->
-    <section id="proyectos" class="py-16 border-b border-slate-800/80">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-10">
-        <div>
-          <span class="font-mono text-xs uppercase tracking-wider text-sky-400">Portafolio Técnico</span>
-          <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Proyectos en Producción</h2>
-        </div>
-        <p class="text-sm text-slate-400">Arquitecturas reales enfocadas en datos, automatización y eficiencia operativa.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-
-        <!-- Proyecto 1 -->
-        <article class="flex flex-col justify-between rounded-2xl bg-[#111827] border border-slate-800 hover:border-sky-500/50 transition p-6">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-mono text-xs">AI &amp; FinOps</span>
-              <span class="font-mono text-xs text-slate-500">Producción</span>
-            </div>
-            <h3 class="text-lg font-bold text-white leading-snug">
-              Asistente Multi-Agente de Ventas e Inventario con IA y Voz
-            </h3>
-            <p class="mt-3 text-sm text-slate-400 leading-relaxed">
-              Sistema conversacional en <strong class="text-slate-200">n8n (Self-Hosted en Docker/Ubuntu)</strong> sobre Telegram con transcripción de voz (<strong class="text-slate-200">Groq Whisper</strong>), Gemini API y control de acceso por rol (Dueño vs. Cliente).
-            </p>
-            <div class="mt-4 p-3 rounded-xl bg-slate-900/90 border border-slate-800/90 text-xs text-slate-300">
-              <span class="text-emerald-400 font-semibold font-mono">Impacto FinOps:</span> Reducción del <strong class="text-white">94% en consumo de tokens</strong> (de 22.000 a 1.168 por ejecución) mediante vistas <code class="text-sky-400">QUERY</code> y <code class="text-sky-400">SUMIF</code> en Google Sheets.
-            </div>
+        <h3 class="text-xl font-bold text-white leading-snug">Asistente Multi-Agente de Ventas e Inventario con IA y Voz</h3>
+        <div class="mt-5 grid md:grid-cols-3 gap-4">
+          <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-4">
+            <div class="lbl text-amber-400">1 · Problema</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">Consultar ventas e inventario desde un canal conversacional con control de acceso por rol (Dueño vs. Cliente), con un consumo de <strong class="text-white">22.000 tokens</strong> por ejecución.</p>
           </div>
-
-          <div class="mt-6">
-            <div class="flex flex-wrap gap-1.5 mb-5">
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">n8n</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Gemini API</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Whisper</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Docker</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Sheets</span>
-            </div>
-            <a href="https://github.com/ExequielMercado/ai-multiagent-sales-finops" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-sky-500 hover:text-slate-950 text-white text-xs font-semibold transition">
-              Ver Arquitectura y Código ↗
-            </a>
+          <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-4">
+            <div class="lbl text-sky-400">2 · Solución / Arquitectura</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">Sistema en <strong class="text-white">n8n (Self-Hosted en Docker/Ubuntu)</strong> sobre Telegram, con transcripción de voz (<strong class="text-white">Groq Whisper</strong>) y <strong class="text-white">Gemini API</strong>.</p>
           </div>
-        </article>
-
-        <!-- Proyecto 2 -->
-        <article class="flex flex-col justify-between rounded-2xl bg-[#111827] border border-slate-800 hover:border-sky-500/50 transition p-6">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md bg-sky-500/10 text-sky-400 border border-sky-500/20 font-mono text-xs">Data &amp; Estadística</span>
-              <span class="font-mono text-xs text-slate-500">Live Demo</span>
-            </div>
-            <h3 class="text-lg font-bold text-white leading-snug">
-              Predictor Mundial FIFA 2026 — Simulación Monte Carlo
-            </h3>
-            <p class="mt-3 text-sm text-slate-400 leading-relaxed">
-              Aplicación analítica que modela los <strong class="text-slate-200">72 partidos de fase de grupos</strong> (432 probabilidades trazables) combinando 6 variables ponderadas (Elo 35%, Forma 25%, Valor de mercado 15%, xG 15%, Lesiones 5% y Contexto 5%).
-            </p>
-            <div class="mt-4 p-3 rounded-xl bg-slate-900/90 border border-slate-800/90 text-xs text-slate-300">
-              <span class="text-sky-400 font-semibold font-mono">Motor Estocástico:</span> <strong class="text-white">100.000 iteraciones</strong> Monte Carlo / Poisson, comparador radar multidimensional y auditoría pre-partido vs. resultado real.
-            </div>
+          <div class="rounded-xl bg-emerald-500/5 border border-emerald-500/25 p-4">
+            <div class="lbl text-emerald-400">3 · Impacto medible</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed"><strong class="text-emerald-400 font-mono text-lg">-94%</strong> de tokens: de 22.000 a 1.168 por ejecución usando vistas <code class="text-sky-400">QUERY</code> y <code class="text-sky-400">SUMIF</code> en Google Sheets.</p>
           </div>
+        </div>
+        <div class="mt-4" data-acc>
+          <button type="button" class="acc-btn w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 text-sm font-semibold text-white transition" aria-expanded="false">
+            <span>Ver detalles técnicos / Arquitectura</span>
+            <svg class="acc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="acc-panel"><div>
+            <div class="mt-3 rounded-xl bg-[#060a12] border border-slate-800 p-4">
+              <div class="lbl text-slate-500 mb-2">Flujo de datos</div>
+              <div class="flow">Telegram (texto / voz)
+  └─▶ n8n · Docker / Ubuntu (self-hosted)
+        ├─▶ Groq Whisper ........ transcripción del audio
+        ├─▶ Control de acceso ... rol Dueño vs. Cliente
+        ├─▶ Gemini API .......... agente conversacional
+        └─▶ Google Sheets ....... vistas QUERY / SUMIF
+              └─▶ respuesta al usuario en Telegram</div>
+              <div class="mt-4 flex flex-wrap gap-1.5"><span class="chip">n8n</span><span class="chip">Gemini API</span><span class="chip">Groq Whisper</span><span class="chip">Docker</span><span class="chip">Ubuntu</span><span class="chip">Google Sheets</span><span class="chip">RBAC</span></div>
+            </div>
+          </div></div>
+        </div>
+        <a href="https://github.com/ExequielMercado/ai-multiagent-sales-finops" target="_blank" rel="noopener" class="btn btn-s mt-4 w-full sm:w-auto">Ver código en GitHub ↗</a>
+      </article>
 
-          <div class="mt-6">
-            <div class="flex flex-wrap gap-1.5 mb-5">
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">JavaScript</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Monte Carlo</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Poisson</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Data Viz</span>
-            </div>
-            <div class="grid grid-cols-2 gap-2">
-              <a href="https://exequielmercado.github.io/world-cup-2026-monte-carlo/" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-semibold transition">
-                Demo en Vivo ↗
-              </a>
-              <a href="https://github.com/ExequielMercado/world-cup-2026-monte-carlo" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold transition">
-                Código ↗
-              </a>
-            </div>
+      <!-- P2 -->
+      <article class="card p-6 sm:p-7">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="px-2.5 py-1 rounded-md bg-sky-500/10 text-sky-400 border border-sky-500/20 font-mono text-xs">Data &amp; Estadística</span>
+          <span class="font-mono text-xs text-slate-500">Live Demo</span>
+        </div>
+        <h3 class="text-xl font-bold text-white leading-snug">Predictor Mundial FIFA 2026 — Simulación Monte Carlo</h3>
+        <div class="mt-5 grid md:grid-cols-3 gap-4">
+          <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-4">
+            <div class="lbl text-amber-400">1 · Problema</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">Estimar de forma trazable los <strong class="text-white">72 partidos de fase de grupos</strong> combinando múltiples variables en un único modelo.</p>
           </div>
-        </article>
-
-        <!-- Proyecto 3 -->
-        <article class="flex flex-col justify-between rounded-2xl bg-[#111827] border border-slate-800 hover:border-sky-500/50 transition p-6">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 font-mono text-xs">Full-Stack &amp; APIs</span>
-              <span class="font-mono text-xs text-slate-500">Cliente Real</span>
-            </div>
-            <h3 class="text-lg font-bold text-white leading-snug">
-              Plataforma Web y Sistema de Reservas — Onide Tattoo
-            </h3>
-            <p class="mt-3 text-sm text-slate-400 leading-relaxed">
-              Aplicación web comercial desarrollada de extremo a extremo para estudio en Edmonton, Canadá (<strong class="text-slate-200">onidetattoo.com</strong>), con portafolio categorizado y motor automatizado de agendamiento.
-            </p>
-            <div class="mt-4 p-3 rounded-xl bg-slate-900/90 border border-slate-800/90 text-xs text-slate-300">
-              <span class="text-indigo-400 font-semibold font-mono">Automatización:</span> Validación multi-calendario vía <strong class="text-white">Google Calendar API</strong> (Service Account) y recordatorios automáticos con <strong class="text-white">Vercel Cron Jobs</strong>.
-            </div>
+          <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-4">
+            <div class="lbl text-sky-400">2 · Solución / Arquitectura</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">Modelo de <strong class="text-white">6 variables ponderadas</strong> con motor estocástico Monte Carlo / Poisson, comparador radar multidimensional y auditoría pre-partido vs. resultado real.</p>
           </div>
-
-          <div class="mt-6">
-            <div class="flex flex-wrap gap-1.5 mb-5">
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Next.js</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Tailwind CSS</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Calendar API</span>
-              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[11px]">Vercel</span>
-            </div>
-            <div class="grid grid-cols-2 gap-2">
-              <a href="https://onidetattoo.com" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-semibold transition">
-                Visitar Web ↗
-              </a>
-              <a href="https://github.com/ExequielMercado/onide-tattoo" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold transition">
-                Código ↗
-              </a>
-            </div>
+          <div class="rounded-xl bg-sky-500/5 border border-sky-500/25 p-4">
+            <div class="lbl text-sky-400">3 · Impacto medible</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed"><strong class="text-sky-400 font-mono text-lg">100.000</strong> iteraciones y <strong class="text-white">432 probabilidades trazables</strong>, publicadas como demo interactiva.</p>
           </div>
-        </article>
+        </div>
+        <div class="mt-4" data-acc>
+          <button type="button" class="acc-btn w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 text-sm font-semibold text-white transition" aria-expanded="false">
+            <span>Ver detalles técnicos / Arquitectura</span>
+            <svg class="acc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="acc-panel"><div>
+            <div class="mt-3 rounded-xl bg-[#060a12] border border-slate-800 p-4">
+              <div class="lbl text-slate-500 mb-2">Ponderación del modelo</div>
+              <div class="space-y-2 text-xs font-mono">
+                <div class="flex items-center gap-3"><span class="w-28 shrink-0 text-slate-300">Elo</span><div class="flex-1 h-2 rounded bg-slate-800"><div class="h-2 rounded bg-sky-400" style="width:35%"></div></div><span class="w-9 text-right text-slate-400">35%</span></div>
+                <div class="flex items-center gap-3"><span class="w-28 shrink-0 text-slate-300">Forma</span><div class="flex-1 h-2 rounded bg-slate-800"><div class="h-2 rounded bg-sky-400" style="width:25%"></div></div><span class="w-9 text-right text-slate-400">25%</span></div>
+                <div class="flex items-center gap-3"><span class="w-28 shrink-0 text-slate-300">Valor mercado</span><div class="flex-1 h-2 rounded bg-slate-800"><div class="h-2 rounded bg-sky-400" style="width:15%"></div></div><span class="w-9 text-right text-slate-400">15%</span></div>
+                <div class="flex items-center gap-3"><span class="w-28 shrink-0 text-slate-300">xG</span><div class="flex-1 h-2 rounded bg-slate-800"><div class="h-2 rounded bg-sky-400" style="width:15%"></div></div><span class="w-9 text-right text-slate-400">15%</span></div>
+                <div class="flex items-center gap-3"><span class="w-28 shrink-0 text-slate-300">Lesiones</span><div class="flex-1 h-2 rounded bg-slate-800"><div class="h-2 rounded bg-sky-400" style="width:5%"></div></div><span class="w-9 text-right text-slate-400">5%</span></div>
+                <div class="flex items-center gap-3"><span class="w-28 shrink-0 text-slate-300">Contexto</span><div class="flex-1 h-2 rounded bg-slate-800"><div class="h-2 rounded bg-sky-400" style="width:5%"></div></div><span class="w-9 text-right text-slate-400">5%</span></div>
+              </div>
+              <div class="flow mt-4">6 variables ponderadas
+  └─▶ Probabilidad por partido (72 partidos · 432 probabilidades)
+        └─▶ Simulación Monte Carlo / Poisson · 100.000 iteraciones
+              ├─▶ Comparador radar multidimensional
+              └─▶ Auditoría pre-partido vs. resultado real</div>
+              <div class="mt-4 flex flex-wrap gap-1.5"><span class="chip">JavaScript</span><span class="chip">Monte Carlo</span><span class="chip">Poisson</span><span class="chip">Data Viz</span></div>
+            </div>
+          </div></div>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <a href="https://exequielmercado.github.io/world-cup-2026-monte-carlo/" target="_blank" rel="noopener" class="btn btn-p">Demo en Vivo ↗</a>
+          <a href="https://github.com/ExequielMercado/world-cup-2026-monte-carlo" target="_blank" rel="noopener" class="btn btn-s">Código ↗</a>
+        </div>
+      </article>
 
+      <!-- P3 -->
+      <article class="card p-6 sm:p-7">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 font-mono text-xs">Full-Stack &amp; APIs</span>
+          <span class="font-mono text-xs text-slate-500">Cliente Real</span>
+        </div>
+        <h3 class="text-xl font-bold text-white leading-snug">Plataforma Web y Sistema de Reservas — Onide Tattoo</h3>
+        <div class="mt-5 grid md:grid-cols-3 gap-4">
+          <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-4">
+            <div class="lbl text-amber-400">1 · Problema</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">Un estudio en Edmonton, Canadá, necesitaba presencia web comercial con portafolio categorizado y agendamiento automatizado.</p>
+          </div>
+          <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-4">
+            <div class="lbl text-sky-400">2 · Solución / Arquitectura</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">Aplicación desarrollada de extremo a extremo con <strong class="text-white">Next.js + Tailwind CSS</strong>, desplegada en <strong class="text-white">Vercel</strong>, con motor de agendamiento propio.</p>
+          </div>
+          <div class="rounded-xl bg-indigo-500/5 border border-indigo-500/25 p-4">
+            <div class="lbl text-indigo-400">3 · Impacto medible</div>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">Validación multi-calendario vía <strong class="text-white">Google Calendar API</strong> y recordatorios automáticos con <strong class="text-white">Vercel Cron Jobs</strong>. Sitio en producción.</p>
+          </div>
+        </div>
+        <div class="mt-4" data-acc>
+          <button type="button" class="acc-btn w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 text-sm font-semibold text-white transition" aria-expanded="false">
+            <span>Ver detalles técnicos / Arquitectura</span>
+            <svg class="acc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="acc-panel"><div>
+            <div class="mt-3 rounded-xl bg-[#060a12] border border-slate-800 p-4">
+              <div class="lbl text-slate-500 mb-2">Flujo de reserva</div>
+              <div class="flow">Cliente (Next.js · Tailwind CSS)
+  └─▶ Solicitud de turno
+        └─▶ Google Calendar API (Service Account)
+              └─▶ Validación multi-calendario
+                    └─▶ Vercel Cron Jobs ─▶ recordatorios automáticos</div>
+              <div class="mt-4 flex flex-wrap gap-1.5"><span class="chip">Next.js</span><span class="chip">Tailwind CSS</span><span class="chip">Calendar API</span><span class="chip">Service Account</span><span class="chip">Vercel Cron</span></div>
+            </div>
+          </div></div>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <a href="https://onidetattoo.com" target="_blank" rel="noopener" class="btn btn-p">Visitar Web ↗</a>
+          <a href="https://github.com/ExequielMercado/onide-tattoo" target="_blank" rel="noopener" class="btn btn-s">Código ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Stack -->
+  <section id="stack" class="py-16 border-b border-slate-800/80 scroll-mt-16">
+    <span class="lbl text-sky-400">Habilidades</span>
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1 mb-8">Stack Técnico</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card p-6">
+        <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-sky-400"></span>Análisis de Datos &amp; BI</h3>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li>• <strong class="text-slate-200">SQL</strong> (Consultas complejas, Joins, Agregaciones, SSMS)</li>
+          <li>• <strong class="text-slate-200">Excel Avanzado</strong> (Tablas dinámicas, Macros, Power Query)</li>
+          <li>• <strong class="text-slate-200">Google Sheets</strong> (QUERY, fórmulas matriciales, ETL ligero)</li>
+          <li>• <strong class="text-slate-200">Power BI &amp; Tableau</strong> (Modelado y tableros de gestión)</li>
+          <li>• <strong class="text-slate-200">WFM / GTR</strong> (SLA, TMO, ocupación y adherencia en vivo)</li>
+        </ul>
       </div>
-    </section>
-
-    <!-- Stack Técnico -->
-    <section id="stack" class="py-16 border-b border-slate-800/80">
-      <span class="font-mono text-xs uppercase tracking-wider text-sky-400">Habilidades</span>
-      <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1 mb-8">Stack Técnico</h2>
-
-      <div class="grid sm:grid-cols-3 gap-6">
-        <div class="p-6 rounded-2xl bg-[#111827] border border-slate-800">
-          <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2">
-            <span class="w-2 h-2 rounded-full bg-sky-400"></span> Análisis de Datos &amp; BI
-          </h3>
-          <ul class="space-y-2 text-sm text-slate-400">
-            <li>• <strong class="text-slate-200">SQL</strong> (Consultas complejas, Joins, Agregaciones, SSMS)</li>
-            <li>• <strong class="text-slate-200">Excel Avanzado</strong> (Tablas dinámicas, Macros, Power Query)</li>
-            <li>• <strong class="text-slate-200">Google Sheets</strong> (QUERY, fórmulas matriciales, ETL ligero)</li>
-            <li>• <strong class="text-slate-200">Power BI &amp; Tableau</strong> (Modelado y tableros de gestión)</li>
-            <li>• <strong class="text-slate-200">WFM / GTR</strong> (SLA, TMO, ocupación y adherencia en vivo)</li>
-          </ul>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-[#111827] border border-slate-800">
-          <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2">
-            <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Automatización &amp; IA
-          </h3>
-          <ul class="space-y-2 text-sm text-slate-400">
-            <li>• <strong class="text-slate-200">n8n</strong> (Self-Hosted, flujos multi-agente, RBAC)</li>
-            <li>• <strong class="text-slate-200">Integración de APIs REST</strong> y Webhooks</li>
-            <li>• <strong class="text-slate-200">LLMs &amp; Audio</strong> (Gemini API, Groq Whisper)</li>
-            <li>• <strong class="text-slate-200">Optimización FinOps</strong> (Reducción de tokens y costos)</li>
-            <li>• <strong class="text-slate-200">Botmaker</strong> y canales conversacionales</li>
-          </ul>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-[#111827] border border-slate-800">
-          <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2">
-            <span class="w-2 h-2 rounded-full bg-indigo-400"></span> Desarrollo &amp; Cloud
-          </h3>
-          <ul class="space-y-2 text-sm text-slate-400">
-            <li>• <strong class="text-slate-200">JavaScript (ES6+), HTML5, CSS3</strong></li>
-            <li>• <strong class="text-slate-200">Next.js &amp; Tailwind CSS</strong></li>
-            <li>• <strong class="text-slate-200">C++ &amp; Java (POO)</strong> (Base de Ingeniería UNC)</li>
-            <li>• <strong class="text-slate-200">Docker &amp; Linux</strong> (Ubuntu VPS, Oracle Cloud)</li>
-            <li>• <strong class="text-slate-200">Git, GitHub &amp; Vercel</strong> (CI/CD)</li>
-          </ul>
-        </div>
+      <div class="card p-6">
+        <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Automatización &amp; IA</h3>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li>• <strong class="text-slate-200">n8n</strong> (Self-Hosted, flujos multi-agente, RBAC)</li>
+          <li>• <strong class="text-slate-200">Integración de APIs REST</strong> y Webhooks</li>
+          <li>• <strong class="text-slate-200">LLMs &amp; Audio</strong> (Gemini API, Groq Whisper)</li>
+          <li>• <strong class="text-slate-200">Optimización FinOps</strong> (Reducción de tokens y costos)</li>
+          <li>• <strong class="text-slate-200">Botmaker</strong> y canales conversacionales</li>
+        </ul>
       </div>
-    </section>
+      <div class="card p-6">
+        <h3 class="text-base font-bold text-white mb-4 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-indigo-400"></span>Desarrollo &amp; Cloud</h3>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li>• <strong class="text-slate-200">JavaScript (ES6+), HTML5, CSS3</strong></li>
+          <li>• <strong class="text-slate-200">Next.js &amp; Tailwind CSS</strong></li>
+          <li>• <strong class="text-slate-200">C++ &amp; Java (POO)</strong> (Base de Ingeniería UNC)</li>
+          <li>• <strong class="text-slate-200">Docker &amp; Linux</strong> (Ubuntu VPS, Oracle Cloud)</li>
+          <li>• <strong class="text-slate-200">Git, GitHub &amp; Vercel</strong> (CI/CD)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-    <!-- Experiencia resumida -->
-    <section id="experiencia" class="py-16 border-b border-slate-800/80">
-      <span class="font-mono text-xs uppercase tracking-wider text-sky-400">Trayectoria</span>
-      <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1 mb-8">Experiencia Relevante</h2>
-
-      <div class="space-y-6">
-        <div class="p-6 rounded-2xl bg-[#111827] border border-slate-800">
+  <!-- Experiencia -->
+  <section id="experiencia" class="py-16 border-b border-slate-800/80 scroll-mt-16">
+    <span class="lbl text-sky-400">Trayectoria</span>
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1 mb-8">Experiencia Relevante</h2>
+    <ol class="relative space-y-6 border-l border-slate-800 pl-6 ml-1.5">
+      <li class="relative">
+        <span class="absolute -left-[31px] top-6 w-2.5 h-2.5 rounded-full bg-emerald-400 ring-4 ring-[#090d16]"></span>
+        <div class="card p-6">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
             <h3 class="text-base font-bold text-white">Analista GTR (Gestión en Tiempo Real) — IPLAN / Nespresso (Apex America)</h3>
-            <span class="font-mono text-xs text-emerald-400">Jul 2024 – Actualidad</span>
+            <span class="font-mono text-xs text-emerald-400 shrink-0">Jul 2024 – Actualidad</span>
           </div>
-          <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-            Monitoreo en tiempo real de KPIs operativos (nivel de servicio, ocupación, TMO y adherencia), extracción y limpieza de reportes con SQL, Excel avanzado y Google Sheets, y optimización dinámica de recursos y canales automatizados (Botmaker, Avaya, CCI, Inconcert).
-          </p>
+          <p class="mt-2 text-sm text-slate-400 leading-relaxed">Monitoreo en tiempo real de KPIs operativos (nivel de servicio, ocupación, TMO y adherencia), extracción y limpieza de reportes con SQL, Excel avanzado y Google Sheets, y optimización dinámica de recursos y canales automatizados (Botmaker, Avaya, CCI, Inconcert).</p>
         </div>
-
-        <div class="p-6 rounded-2xl bg-[#111827] border border-slate-800">
+      </li>
+      <li class="relative">
+        <span class="absolute -left-[31px] top-6 w-2.5 h-2.5 rounded-full bg-sky-400 ring-4 ring-[#090d16]"></span>
+        <div class="card p-6">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
             <h3 class="text-base font-bold text-white">Consultor de Datos y Automatización — Mercado Analytics (Proyectos Independientes)</h3>
-            <span class="font-mono text-xs text-sky-400">2025 – Actualidad</span>
+            <span class="font-mono text-xs text-sky-400 shrink-0">2025 – Actualidad</span>
           </div>
-          <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-            Diseño de tableros de control comercial, modelado relacional en SQL Server, automatización de flujos de atención y ventas con n8n e IA, y desarrollo de soluciones web a medida para PyMEs y clientes internacionales.
-          </p>
+          <p class="mt-2 text-sm text-slate-400 leading-relaxed">Diseño de tableros de control comercial, modelado relacional en SQL Server, automatización de flujos de atención y ventas con n8n e IA, y desarrollo de soluciones web a medida para PyMEs y clientes internacionales.</p>
         </div>
-
-        <div class="p-6 rounded-2xl bg-[#111827] border border-slate-800">
+      </li>
+      <li class="relative">
+        <span class="absolute -left-[31px] top-6 w-2.5 h-2.5 rounded-full bg-slate-500 ring-4 ring-[#090d16]"></span>
+        <div class="card p-6">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
             <h3 class="text-base font-bold text-white">Analista Administrativo &amp; Soporte Técnico Cloud — IPLAN / Claro Cloud (Apex America)</h3>
-            <span class="font-mono text-xs text-slate-400">Abr 2022 – Ene 2025</span>
+            <span class="font-mono text-xs text-slate-400 shrink-0">Abr 2022 – Ene 2025</span>
           </div>
-          <p class="mt-2 text-sm text-slate-400 leading-relaxed">
-            Control de cuentas corrientes corporativas, análisis de desvíos de facturación y diagnóstico de incidencias técnicas en infraestructura de servidores y data centers virtuales bajo acuerdos de nivel de servicio (SLA).
-          </p>
+          <p class="mt-2 text-sm text-slate-400 leading-relaxed">Control de cuentas corrientes corporativas, análisis de desvíos de facturación y diagnóstico de incidencias técnicas en infraestructura de servidores y data centers virtuales bajo acuerdos de nivel de servicio (SLA).</p>
         </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Formación -->
+  <section id="formacion" class="py-16 border-b border-slate-800/80 scroll-mt-16">
+    <span class="lbl text-sky-400">Base académica</span>
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1 mb-8">Formación &amp; Certificaciones</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div class="card p-5 sm:col-span-2 lg:col-span-1 border-sky-500/30"><span class="chip !bg-sky-500/10 !text-sky-400">En curso</span><h3 class="mt-3 font-bold text-white">Ingeniería Electrónica</h3><p class="text-sm text-slate-400 mt-1">Universidad Nacional de Córdoba (UNC)</p></div>
+      <div class="card p-5"><span class="chip">Carrera</span><h3 class="mt-3 font-bold text-white">Técnico Electrónico</h3><p class="text-sm text-slate-400 mt-1">Formación técnica</p></div>
+      <div class="card p-5"><span class="chip">Data</span><h3 class="mt-3 font-bold text-white">Data Analytics</h3><p class="text-sm text-slate-400 mt-1">Coderhouse</p></div>
+      <div class="card p-5"><span class="chip">Curso</span><h3 class="mt-3 font-bold text-white">Marketing Digital</h3><p class="text-sm text-slate-400 mt-1">Certificación</p></div>
+      <div class="card p-5"><span class="chip">Telecom</span><h3 class="mt-3 font-bold text-white">Fibra Óptica</h3><p class="text-sm text-slate-400 mt-1">EPEC</p></div>
+      <div class="card p-5"><span class="chip">Telecom</span><h3 class="mt-3 font-bold text-white">Radioenlaces</h3><p class="text-sm text-slate-400 mt-1">UTN</p></div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 scroll-mt-16">
+    <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-[#0f1626] border border-slate-800 p-8 sm:p-10 text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white">¿Buscás sumar perfil analítico y automatización a tu equipo?</h2>
+      <p class="mt-3 max-w-xl mx-auto text-sm sm:text-base text-slate-400">Abierto a conversar sobre posiciones y proyectos en Data Analytics, Business Intelligence, Operations / WFM y AI Automation, en la modalidad que mejor se adapte.</p>
+      <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+        <a href="mailto:exequiel797@gmail.com" class="btn btn-p">exequiel797@gmail.com</a>
+        <button type="button" data-copy="exequiel797@gmail.com" class="btn btn-s" aria-live="polite">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h10"/></svg>
+          <span data-copy-label>Copiar email</span>
+        </button>
+        <a href="https://www.linkedin.com/in/exequiel-mercado-9b38561ab/" target="_blank" rel="noopener" class="btn btn-s">LinkedIn ↗</a>
+        <a href="https://github.com/ExequielMercado" target="_blank" rel="noopener" class="btn btn-s">GitHub ↗</a>
       </div>
-    </section>
+    </div>
+  </section>
+</main>
 
-    <!-- Contacto -->
-    <section id="contacto" class="py-16">
-      <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-[#111827] border border-slate-800 p-8 sm:p-10 text-center">
-        <h2 class="text-2xl sm:text-3xl font-bold text-white">¿Buscás sumar perfil analítico y automatización a tu equipo?</h2>
-        <p class="mt-3 max-w-xl mx-auto text-sm sm:text-base text-slate-400">
-          Disponible para posiciones 100% remotas en Data Analytics, Business Intelligence, Operations / WFM y AI Automation.
-        </p>
-        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
-          <a href="mailto:exequiel797@gmail.com" class="px-5 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition">
-            exequiel797@gmail.com
-          </a>
-          <a href="https://www.linkedin.com/in/exequiel-mercado-9b38561ab/" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-sm font-medium transition">
-            Conectar en LinkedIn
-          </a>
-          <a href="https://github.com/ExequielMercado" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 text-sm font-medium transition">
-            Explorar GitHub
-          </a>
-        </div>
-      </div>
-    </section>
+<footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500 font-mono">
+  © 2026 Exequiel David Mercado · Córdoba, Argentina
+</footer>
 
-  </main>
+<script>
+(function () {
+  // Progreso de lectura
+  var bar = document.getElementById('progress'), tick = false;
+  function updateBar() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    tick = false;
+  }
+  window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(updateBar); } }, { passive: true });
+  updateBar();
 
-  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500 font-mono">
-    © 2026 Exequiel David Mercado · Córdoba, Argentina
-  </footer>
+  // Menú móvil
+  var btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  var icoO = document.getElementById('icoOpen'), icoC = document.getElementById('icoClose');
+  function setMenu(open) {
+    menu.classList.toggle('hidden', !open);
+    menu.classList.toggle('flex', open);
+    icoO.classList.toggle('hidden', open);
+    icoC.classList.toggle('hidden', !open);
+    btn.setAttribute('aria-expanded', open);
+    btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  }
+  btn.addEventListener('click', function () { setMenu(btn.getAttribute('aria-expanded') !== 'true'); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth >= 768) setMenu(false); });
 
+  // Sección activa
+  var links = [].slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = ['proyectos', 'stack', 'experiencia', 'formacion'].map(function (id) { return document.getElementById(id); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  // Acordeones
+  document.querySelectorAll('[data-acc]').forEach(function (acc) {
+    var b = acc.querySelector('.acc-btn');
+    b.addEventListener('click', function () {
+      var open = acc.classList.toggle('acc-open');
+      b.setAttribute('aria-expanded', open);
+    });
+  });
+
+  // Copiar email
+  function fallbackCopy(text) {
+    var t = document.createElement('textarea');
+    t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(t); return ok;
+  }
+  document.querySelectorAll('[data-copy]').forEach(function (el) {
+    var label = el.querySelector('[data-copy-label]'), orig = label.textContent, timer;
+    el.addEventListener('click', function () {
+      var text = el.getAttribute('data-copy');
+      var done = function (ok) {
+        label.textContent = ok ? '¡Copiado!' : text;
+        el.classList.toggle('!border-emerald-400', ok);
+        el.classList.toggle('!text-emerald-400', ok);
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          label.textContent = orig;
+          el.classList.remove('!border-emerald-400', '!text-emerald-400');
+        }, 2000);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+      } else { done(fallbackCopy(text)); }
+    });
+  });
+})();
+</script>
 </body>
 </html>
